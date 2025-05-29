@@ -1,4 +1,4 @@
-[[Elemental Masters - The actual lords of the Phoenix
+[[Elemental Masters]] - The actual lords of the Phoenix
 
 [[Agasha Family]]
 
@@ -8,5 +8,5 @@
 
 [[Shiba Family]] - Direct line
 
-[[Clans page]]
+[[Clans]]
 
